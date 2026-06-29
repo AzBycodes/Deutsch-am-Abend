@@ -40,9 +40,9 @@
  */
 
 // ===== PASTE YOUR EMAILJS CREDENTIALS HERE =====
-const EMAILJS_PUBLIC_KEY = 'xxxxx';     // Your Public Key
-const EMAILJS_SERVICE_ID = 'service_xxxxx';  // Your Service ID (e.g., service_abc123def456)
-const EMAILJS_TEMPLATE_ID = 'template_xxxxx'; // Your Template ID (e.g., template_abc123def456)
+const EMAILJS_PUBLIC_KEY = '2gmqT7hGWD_W4y83O';     // Your Public Key
+const EMAILJS_SERVICE_ID = 'service_g4yj10u';  // Your Service ID (e.g., service_abc123def456)
+const EMAILJS_TEMPLATE_ID = 'template_e1gx68f'; // Your Template ID (e.g., template_abc123def456)
 // ============================================
 
 // Initialize EmailJS with your Public Key
